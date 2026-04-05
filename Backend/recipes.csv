@@ -1,0 +1,70 @@
+"recipe_id","title","title_fr","core_type","meal_time","accompaniment_tag","prep_time","cook_time","serving_size","cuisine","instructions","instructions_fr"
+101,"Eru","Eru","Soup/Sauce","Dinner,Traditional ","fufu corn, Water fufu, garri",NULL,45,3,"Cameroonian","1.If using dried eru leaves, soak them in warm water for at least 30 minutes to an hour to soften them. Some people add a pinch of baking soda to maintain the green color. Wash thoroughly and drain.
+2.Wash and cut the assorted meat and cow skin into bite-sized pieces. Place them in a large pot, add salt and seasoning cubes, and enough water to cook until tender.
+3.Add smoked or stock fish towards the end of the meat cooking time.
+4.Add Vegetables:
+Once the meat is cooked and most of the water has reduced, add the chopped spinach or waterleaf. Cook on medium heat for about 5-10 minutes, stirring occasionally. Do not cover the pot at this stage to help preserve the green color of the leaves. The spinach will release its own water, which helps soften the eru.
+5.Combine and Cook:
+Drain the soaked eru leaves and add them to the pot with the meat and spinach mixture. Mix thoroughly until all ingredients are well combined.
+6.Season and Finish:
+1.Add the ground crayfish, palm oil, and optional habanero pepper to the pot. Stir well to incorporate the oil.
+2.Adjust seasoning with additional salt and bouillon cubes if needed.
+3.Allow the mixture to simmer on low heat for about 10-15 minutes, stirring intermittently, until the flavors are blended and the dish is done.
+7.Serve:
+Eru is traditionally served hot with water fufu or garri. ",NULL
+102,"Achu and yellow soup","taro et la sauce jaune","Solid /staple",NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+103,"groundnut soup","sauce d'arrachide","Soup/sauce","Dinner","Rice, Plantains ,unripe banana, yam",NULL,30,3,"Cameroonian"," 1.Roast the groundnuts in a skillet for about 5-10 minutes until golden brown, stirring often. 2.Let them cool completely, then grind into a smooth paste or powder. Mix the paste with about one cup of water to create a smooth consistency.
+3.Cook the meat: Place the meat in a pot with a small amount of water, a seasoning cube, and some chopped onion. Simmer for about 20 minutes until the meat is tender.
+4.Sauté the base: In a separate pot, heat the oil and sauté the remaining chopped onion for a few minutes. Add the diced tomatoes, minced garlic, ginger, and any other spices like white pepper, and cook until softened.
+5.Combine and simmer: Add the groundnut paste and stir well. Pour in the cooked meat and its broth, adding more water or stock as needed to reach your desired soup quantity. 6.Add seasoning cubes and salt to taste, then cover and let it simmer.
+7.Finish and serve: Once the soup has thickened to your liking, stir in any optional additions like ground crayfish or chopped green spices. Simmer for a final 5 minutes before serving hot with rice, fufu, or boiled plantains. ",NULL
+104,"Ndole","ndole",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+105,"Poulet DG","Poulet DG",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+106,"okro soup","sauce gombo",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+107,"cornchaff","cornchaff",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+108,"coq,cok","coq,kok",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+109,"Sanga","sanga",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+110,"Egusi pudding","met de pistache",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+111,"beans soup,beans","sauce haricot",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+112,"Tomato stew","Sauce Tomate",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+113,"koki","koki",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+114,"koki corn","met de mais",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+115,"kwacoco bible","macabo rape",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+116,"mbongo chobi","mbongo chobi",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+117,"pomme pile, mashed potatoes and beans","pomme pile",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+118,"njansa sauce",NULL,NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+119,"turning cocoyams, turning coco","macabo saute",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+120,"turning plantains, turning planti","plantains saute",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+121,"njama njama, huckleberry ",NULL,NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+122,"kati kati","kati kati",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+123,"banga soup","sauce banga",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+124,"pepper soup",NULL,NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+125,"kondre","kondre",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+126,"spaghetti ","spaghetti ",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+127,"macaroni","macaroni",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+128,"egusi soup","sauce pistache",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+129,"ekwang","ekwang",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+130,"turning irish","pomme saute",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+131,"Fried eggs","oeufs frit","Stand-Alone Meal","Breakfast","Bread",10,15,1,"Cameroon","1)chop all ingredients (vegetables, seasoning,spices) into a bowl.
+2)Pour Oil in the frying pan and allow to heat(20 sec).
+3)While Oil is on fire crack the raw eggs in the bowl and beat thouroughly(causes egg to rise giving it a firm texture/look).
+4)pour the mixture into the pan and spread evenly using swaying motion  and all to cook for (1 min) or when the glides easily  on the pans surface.
+5)turn the eggs surface either through: flipping(for pros), spatula or a fork and flat plate, to exchange the raw surface with the cooked one underneath.
+6)allow for another 30sec- 1minand serve in a dish along with bread.","1) Hachez tous les ingrédients (légumes, assaisonnements, épices) dans un bol.
+
+2) Versez l'huile dans une poêle et laissez chauffer 20 secondes.
+
+3) Pendant que l'huile est chaude, cassez les œufs crus dans le bol et battez-les vigoureusement (cela les fera gonfler et leur donnera une texture ferme).
+
+4) Versez le mélange dans la poêle et répartissez-le uniformément en effectuant un mouvement de balancier. Laissez cuire 1 minute, ou jusqu'à ce que le mélange se détache facilement du fond de la poêle.
+
+5) Retournez les œufs, soit en les retournant (pour les professionnels), soit à l'aide d'une spatule ou d'une fourchette et d'une assiette plate, afin de faire correspondre la surface crue avec la surface cuite du dessous.
+
+6) Laissez reposer encore 30 secondes à 1 minute et servez dans un plat avec du pain."
+132,"banane melaxe","banane melaxe",NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+133,"pancakes",NULL,NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+134,"fried rice",NULL,NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+135,"nkuem",NULL,NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+136,"nqui",NULL,NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+137,"turning yam",NULL,NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL
+138,"salad",NULL,NULL,NULL,NULL,NULL,NULL,4,"Cameroonian",NULL,NULL

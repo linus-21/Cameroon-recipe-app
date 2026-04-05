@@ -1,0 +1,8 @@
+"link_id","recipe_id","ingredient_id","quantity","unit","is_critical"
+12,101,103,"3.00","bundles",True
+13,101,104,"2.00","bundles",True
+14,101,1,"1.50","liters",True
+15,101,4,"2.00","cups",False
+16,105,5,"2.00","pieces",True
+17,105,6,"1.00","tsp",False
+18,105,9,"0.50","liters",True

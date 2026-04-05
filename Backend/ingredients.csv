@@ -1,0 +1,127 @@
+"ingredient_id","name","nom","alt_name","category","category_fr","is_common"
+1,"Palm Oil","Huile de palme","Red Oil/huile rouge","Oil/Fat","huile/graisse",True
+2,"Bitterleaf","Ndolé",NULL,"Vegetable","Legumes",False
+3,"Groundnut","Arachide","peanut","Nut/Seed","noix/graine",True
+4,"Shrimp (Dried)","Crevettes séchées","crayfish/crevettes","Protein","protéine",True
+5,"Onion","Oignon",NULL,"Vegetable","Legumes",True
+6,"Salt","Sel",NULL,"Seasoning","assaisonnement",True
+7,"Maggi Cube","cube maggi","cube","Seasoning","assaisonnement",True
+8,"olive oil"," huile dolive",NULL," Oil/Fat"," huile/graisse",False
+9,"vegetable oil"," huile vegetale ","groundnut oil ","Oil/Fat ","huile/graisse ",True
+10,"Coconut oil"," Huile de coco ",NULL," Oil/Fat ","huile/graisse ",False
+11,"pork fat ","graisse de porc ",NULL,"Oil/Fat ","huile/graisse",False
+12,"cottonseed oil ","huile de coton ",NULL,"Oil/Fat ","huile/graisse ",False
+13,"green beans ","Haricots verts",NULL,"Legumes ","Legumes ",False
+14,"red beans"," Haricots rouges"," kidney beans"," Legumes ","Legumes",False
+15,"black beans"," Haricots noirs ",NULL,"Legumes ","Legumes",False
+16,"white beans ","haricots blancs",NULL," Legumes ","Legumes ",False
+17,"soybeans ","soja ","soya beans ","Legumes"," Legumes",False
+18,"peas ","Petits pois ","null ","Legumes ","Legumes ",False
+19,"garlic"," ail ",NULL,"Legumes"," Legumes ",True
+20,"ginger ","gingembre ","ginger"," Legumes"," Legumes",True
+21,"green pepper"," poivron",NULL," Legumes ","Legumes ",False
+22," habanero pepper"," piment"," pepper"," Legumes"," Legumes",True
+23,"bread ","pain ",NULL,"pastries ","pâtisseries",True
+24,"coconut rice ","riz à la noix de coco"," rice ","grains/flour ","céréales/farine ",True
+25,"white rice"," riz blanc"," rice"," grains/flour ","céréales/farine ",True
+26,"brown rice"," riz brun ","rice"," grains/flour ","céréales/farine",False
+27,"basmati rice ","riz basmati ","rice"," grains/flour ","céréales/farine",False
+28,"millet ","millet"," null ","grains/flour ","céréales/farine",True
+29,"oat"," avoine"," null ","grains/flour ","céréales/farine ",False
+30,"ndop rice ","riz ndop"," rice ","grains/flour ","céréales/farine",True
+31,"flour ","farine"," null ","grains/flour ","céréales/farine ",False
+32,"baking soda ","bicarbonate de soude ",NULL," pastries ","pâtisseries",False
+33,"yeast ","levure ",NULL," pastries"," pâtisseries",False
+34,"baking powder"," levure chimique",NULL,"pastries ","pâtisseries ",False
+35,"vanilla ","vanille ",NULL," pastries ","pâtisseries ",False
+36,"sugar ","sucre",NULL,"sweets ","sucreries",True
+37,"brown sugar ","cassonade ","sucre roux ","sweets ","sucreries",True
+38,"honey ","miel ",NULL," sweets ","sucreries ",True
+39,"white pepper"," poivre blanc ","null"," Legumes ","Legumes ",False
+40," lemon thyme ","thyme citronne ",NULL,"Legumes"," Legumes",False
+41," dried cilantro"," coriandre séchée",NULL," Legumes"," Legumes ",False
+42," okra ","gombo ","okroa ","vegetable ","Legumes",True
+43,"melon seeds"," graines de melon ","egusi/pistaches ","Nut/Seed ","noix/graine ",False
+44,"ogbono ","Ndo`o"," null"," spice"," épice",False
+45,"smoked fish"," poisson fumé ","mbonga ","fish/meat ","poisson/viande",False
+46,"ripe ","plantain ","plantain mûr"," null starch ","amidon ",False
+47,"unripe plantain","plantain vert"," null ","starch ","amidon",False
+48,"banana ","banane"," null ","fruits"," fruit ",False
+49,"unripe banana ","banane vert ","null ","starch ","amidon ",False
+50,"cocoyams ","cocos"," taro"," starch ","amidon ",False
+51,"yams ","ignames ","null ","starch ","amidon ",False
+52,"sweet potatoes","patates douces"," null ","starch ","amidon ",False
+53,"irish potatoes ","pommes de terre"," null ","starch ","amidon ",False
+54,"smoked meat"," viande fumée ","null ","fish/meat ","poisson/viande ",False
+55,"african nutmeg","muscade africaine","pebe ","spice"," épice ",False
+56,"leeks"," poireaux ","null ","vegetable ","Legumes ",True
+57,"akpi seeds"," graines d`akpi"," djansa ","spice"," épice ",False
+58,"mbongo spice ","Épice mbongo ","mbongo spice ","spice"," épice ",False
+59,"black pepper ","poivre noir"," null ","spice ","épice",False
+60,"tilapia"," tilapia"," null ","fish/meat ","poisson/viande",False
+61,"chicken"," poulet"," null"," fish/meat"," poisson/viande",False
+62,"beef ","Bœuf ","cow meat ","fish/meat ","poisson/viande",False
+63,"pork ","porc"," pork meat ","fish/meat ","poisson/viande",False
+64,"tomatoes ","tomates"," null ","vegetable"," légumes",True
+65,"maggi ","crevettemaggi ","crevette ","null ","Seasoning assaisonnement ",True
+66,"apple ","pomme de france"," null ","fruits"," fruit ",False
+67," cocoyam leaves"," feuilles de taro ","coco leaf ","vegetable"," Legumes ",False
+68,"plantain leaves ","feuilles de plantainp","lantain leaf ","vegetable ","Legumes ",False
+69,"banana leaves ","feuilles de banane","banana leaf ","vegetable"," Legumes",False
+70," black-eyed  peas ","haricots à oeil noir","koki beans ","Legumes ","Legumes ",False
+71,"corn ","Maïs ","maize ","grains/flour"," céréales/farine ",True
+72,"bush pepper ","rondelles ","country onions"," spice ","épice",False
+73,"cow skin"," peau de vache ","canda ","fish/meat ","poisson/viande ",False
+74,"ajino moto ","ajinomoto"," null"," Seasoning ","assaisonnement",True
+75,"thyme"," thym ","null ","spice ","épice ",False
+76,"sachet tomato ","tomates en sachet"," elena tomato/roma"," Seasoning ","assaisonnement",True
+77,"red cocoyam ","taro rouge ","null"," starch ","amidon ",False
+78,"white cocoyam","taro blanc"," null"," starch"," amidon ",False
+79,"lime stone"," pierre calcaire"," kanwa"," Seasoning ","assaisonnement ",True
+80,"carrot ","carrotte ","null"," vegetable ","Legumes ",False
+81,"corn flour ","farine de maïs ","fufu"," grain/flour"," céréales/farine ",True
+82,"rice flour"," farine de riz ","null ","grain/flour"," céréales/farine ",False
+83,"huckleberry"," airelle"," njama njama ","vegetable ","Legumes ",False
+84,"egg"," Œufs"," oeufs ","Protein ","protéine ",True
+85," african eggplant ","oeuf de jardin"," garden egg ","vegetable ","Legumes",False
+86," cassava leaves ","feuilles de manioc ","null ","vegetable ","Legumes",False
+87,"fresh corn"," Maïs frais ","sweet corn"," grains/flour ","céréales/farine",False
+88,"cassava"," manioc"," null ","starc","h amidon ",False
+89,"sweet yam"," igname douce"," null ","starch ","amidon",False
+90,"spaghetti ","spaghetti"," null"," paster"," pâtes",True
+91,"cabbage"," chou"," white cabbage"," vegetable"," Legumes",False
+92,"greenspice ","condiments vert"," green spice/condiments vert"," vegetable"," Legumes ",True
+93,"bobolo ","bobolo"," null ","starch ","amidon ",False
+94,"miondo"," miondo"," null ","starch ","amidon",False
+95,"gari ","tapioca"," savior/sauveur"," starch ","amidon ",True
+96,"cornflakes"," pétales de maïs"," null"," Cereal"," céréales/farine",False
+97,"milk"," lait ","null"," protein"," protéine ",True
+98,"margarine ","margarine"," butter"," Oil/Fat"," huile/graisse",False
+99,"red cabbage"," chou rouge ","null ","vegetable"," Legumes",True
+100,"mayonaise"," mayonaise ","null ","sauce ","sauce",True
+101,"goat meat"," Viande de chèvre"," null"," fish/meat"," poisson/viande",False
+102,"bush meat"," Viande de brousse","null ","fish/meat ","poisson/viande",False
+103,"eru ","null ","okazi leaf"," vegetable ","Legumes ",False
+104,"water leaf ","spinach ","null","vegetable ","Legumes",False
+105,"folere ","null"," null","vegetable ","Legumes",False
+106,"mango ","Mangue"," null ","fruit ","fruit",False
+107,"avocados ","avocates"," pear ","fruits ","fruit",False
+108,"papayas ","papaye ","paw paw"," fruits ","fruit ",False
+109,"oranges ","orange"," null ","fruits","fruit",False
+110,"watermelon ","Pastèque"," null ","fruits"," fruit",False
+111,"lime ","citron vert ","null ","fruits"," fruit ",False
+112,"lemon ","citron"," null ","fruits ","fruit ",False
+113,"coconut ","noix de coco"," null"," fruits"," fruit",False
+114,"pineapple ","ananas"," null"," fruits ","fruit",False
+115,"african pear ","avocates"," butter pear"," fruits"," fruit",False
+116,"grapes ","raisin ","null"," fruits"," fruit",False
+117,"strawberries ","fraise ","null ","fruits"," fruit ",False
+118,"chocolate"," chocolate"," null"," pastries ","pâtes ",True
+119,"cucumber ","cocombre"," null ","fruits"," fruit",False
+120,"tumeric"," curcuma ","null ","spice"," épice ",False
+121,"mint leaves ","feuilles de menthenull","null"," vegetable ","Legumes ",False
+122,"curry powder ","Poudre de curry ","null ","spice"," épice",False
+123,"mackerel"," maquereau"," maquereau ","fish/meat"," poisson/viande",False
+124,"fresh fish"," poisson frais"," null"," fish/meat ","poisson/viande",False
+125,"water fufu"," couscous manioc"," cassava paste/pâte de manioc ","starch"," amidon ",False
+126,"macaroni ","macaroni ","null"," pasta"," pâtes",True

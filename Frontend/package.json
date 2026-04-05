@@ -1,0 +1,24 @@
+{
+  "name": "cameroon-recipe-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node index.js",
+    "backend": "cd ../backend && python app.py",
+    "dev:all": "concurrently \"npm run dev\" \"npm run backend\""
+  },
+  "dependencies": {
+    "axios": "^1.13.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.2",
+    "vite": "^5.4.8"
+  }
+}
